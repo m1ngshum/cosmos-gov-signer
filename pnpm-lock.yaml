@@ -1023,8 +1023,8 @@ packages:
     engines: {node: '>=20.11'}
     hasBin: true
 
-  ws@7.5.13:
-    resolution: {integrity: sha512-rsKI6xDBFVf4r/x8XyChGK04QR/XHroxs/jUcoWvtEZM8TPU/X/uIY9B1CsSzYws9ZJb/6bbBu7dPhFW00CAoA==}
+  ws@7.5.14:
+    resolution: {integrity: sha512-u9Oi2nQ8SZnTUAf6spLLKF5TyqoG3Nbbrd4ai6Sjo4P24bycDewhQqtNMIg4bFpnpH/TD4qk4IuAVhT0HIIqug==}
     engines: {node: '>=8.3.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -1241,8 +1241,8 @@ snapshots:
   '@cosmjs/socket@0.39.0':
     dependencies:
       '@cosmjs/stream': 0.39.0
-      isomorphic-ws: 4.0.1(ws@7.5.13)
-      ws: 7.5.13
+      isomorphic-ws: 4.0.1(ws@7.5.14)
+      ws: 7.5.14
       xstream: 11.14.0
     transitivePeerDependencies:
       - bufferutil
@@ -1680,9 +1680,9 @@ snapshots:
     dependencies:
       es-define-property: 1.0.1
 
-  isomorphic-ws@4.0.1(ws@7.5.13):
+  isomorphic-ws@4.0.1(ws@7.5.14):
     dependencies:
-      ws: 7.5.13
+      ws: 7.5.14
 
   isows@1.0.7(ws@8.21.0):
     dependencies:
@@ -1889,7 +1889,7 @@ snapshots:
 
   why-is-node-running@3.2.1: {}
 
-  ws@7.5.13: {}
+  ws@7.5.14: {}
 
   ws@8.21.0: {}
 
